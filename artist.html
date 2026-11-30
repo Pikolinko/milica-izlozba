@@ -19,6 +19,24 @@
   <meta property="og:title" content="Milica Novaković — O meni" />
   <meta property="og:description" content="Priča o slikarki Milici Novaković, njenom radu, tehnici i stvaralačkom putu." />
   <meta property="og:type" content="website" />
+  <!-- Jedna kolona teksta u sekcijama O meni i Moj rad -->
+  <style>
+    .artist-page .artist-story .artist-story__columns {
+      display: block;
+      columns: auto;
+      column-count: 1;
+      width: 100%;
+      max-width: 100%;
+      box-sizing: border-box;
+    }
+    .artist-page .artist-story .artist-story__columns > p {
+      margin: 0 0 1em;
+      max-width: 100%;
+    }
+    .artist-page .artist-story .artist-story__columns > p:last-child {
+      margin-bottom: 0;
+    }
+  </style>
 </head>
 
 <body class="gallery-page artist-page">
@@ -68,27 +86,41 @@
     </div>
   </section>
 
-  <!-- INTRO -->
-  <section class="artist-intro">
-    <div class="container artist-intro__grid">
-      <p class="artist-intro__number">01</p>
-
-      <div class="artist-intro__title">
-        <p class="section-kicker">O meni</p>
-        <h2>Put koji spaja obrazovanje, rad sa decom i slikarstvo.</h2>
+  <!-- 01 O MENI -->
+  <section class="artist-story">
+    <div class="container artist-story__grid">
+      <div class="artist-story__index">
+        <span>01</span>
+        <span class="artist-story__label">O meni</span>
       </div>
 
-      <div class="artist-intro__text">
-        <p>
-          Milica Novaković je završila Višu pedagošku školu i diplomirala likovne nauke
-          sa temom „Likovno opažanje u srednjoškolskom uzrastu“.
-        </p>
+      <div class="artist-story__body">
+        <h2>Put koji spaja obrazovanje, rad sa decom i slikarstvo.</h2>
 
-        <p>
-          Kasnije završava osnovne strukovne studije prvog stepena na studijskom programu
-          vaspitač dece predškolskog uzrasta na Visokoj školi strukovnih studija za
-          obrazovanje vaspitača u Kikindi.
-        </p>
+        <div class="artist-story__columns">
+          <p>
+            Rođena sam 1981. godine. Obrazovala sam se u Beogradu, gde sam završila 
+		    Pedagošku akademiju, sa diplomskim radom iz likovne metodike. 
+		    Svoje obrazovanje nastavila sam na osnovnim strukovnim studijama za 
+		    vaspitača dece predškolskog uzrasta, a trenutno pohađam master studije. 
+          </p>
+
+          <p>
+            Petnaest godina živela sam i radila u inostranstvu, u Grčkoj, Abu Dabiju 
+		    i Dubaiju, gde sam stekla bogato profesionalno i životno iskustvo. 
+		    Paralelno sa radom u struci, posećivala sam ateljee uglednih slikara, 
+		    razvijajući svoje znanje, umetnički senzibilitet i ljubav prema slikarstvu.
+          </p>
+		  <p>
+            Poslednje dve godine zaposlena sam u Predškolskoj ustanovi „Dečji dani“, 
+		    u opštini Stari grad, gde sam započela svoje vaspitačko iskustvo.
+          </p>
+		  <p>
+            Pedagogija i umetnost predstavljaju dve neraskidivo povezane oblasti mog
+		    života. One se međusobno prožimaju, dopunjuju i inspirišu, oblikujući moj
+		    lični i profesionalni put.
+          </p>
+        </div>
       </div>
     </div>
   </section>
@@ -106,15 +138,28 @@
 
         <div class="artist-story__columns">
           <p>
-            Od 2015. do 2024. godine Milica je živela i radila u struci u inostranstvu.
-            Po povratku u Beograd nastavlja profesionalni rad u predškolskoj ustanovi
-            „Dečiji dani“, gde je ranije i započela svoj vaspitački put.
+            U svom umetničkom radu istražujem odnos boje, svetlosti i emocije, 
+			stvarajući dela koja predstavljaju spoj ličnog iskustva, unutrašnjeg 
+			doživljaja i dugogodišnje posvećenosti slikarstvu. Za mene slikarstvo 
+			nije samo način umetničkog izražavanja, već i prostor slobode, istraživanja
+			i komunikacije sa svetom.
           </p>
-
           <p>
-            Ljubav prema slikarstvu povezivala je i sa radom sa decom — prikupljajući
-            njihove likovne radove i spajajući ih u zajedničke kompozicije. Deo tih radova
-            i danas se nalazi u centralnom vrtiću.
+            Moje slike danas se nalaze u privatnim kolekcijama u Dubaiju i Beogradu. 
+			Pored slikarstva, bavim se i ilustracijom. Kao ilustrator književnih novina
+			„Svitak“, stvaram ilustracije, crteže i likovne priloge koji prate književne
+			sadržaje, povezujući pisanu reč i likovni izraz.
+          </p>
+		  <p>
+            Posebno mesto u mom radu zauzimaju likovni projekti koje ostvarujem sa decom. 
+			Kroz njih podstičem dečju kreativnost, maštu, slobodu izražavanja i ljubav prema 
+			umetnosti. Radovi nastali u okviru ovih projekata i danas se mogu videti u 
+			centralnom objektu Predškolske ustanove „Dečji dani“.
+          </p>
+		  <p>
+            Bilo da stvaram na platnu, ilustrujem književne sadržaje ili otkrivam svet 
+			umetnosti zajedno sa decom, moj rad povezuje ista nit – potreba da se kroz boju, 
+            oblik i emociju izrazi ono što reči ponekad ne mogu da prenesu.
           </p>
         </div>
       </div>
@@ -191,8 +236,7 @@
 
         <div class="artist-path__note">
           <p>
-            Hronologiju samostalnih i grupnih izložbi dodaćemo kada budu potvrđeni tačni nazivi,
-            godine i lokacije, kako na sajtu ne bi stajali privremeni ili izmišljeni podaci.
+            Hronologiju samostalnih i grupnih izložbi možete videti na stranici događaji.
           </p>
           <a class="text-link" href="events.html">Događaji <span aria-hidden="true">→</span></a>
         </div>
@@ -224,6 +268,7 @@
       <div class="footer__label">Kontakt</div>
       <a class="footer__link" href="mailto:milicanova.art@gmail.com">milicanova.art@gmail.com</a>
       <a class="footer__link" href="https://instagram.com/milicanova.art/" target="_blank" rel="noreferrer">Instagram</a>
+	  <a class="footer__link" href="tel:+381641884920">064 188 49 20</a>
     </div>
   </div>
 
