@@ -49,6 +49,8 @@
     @media(max-width:980px) { .exhibition-page .ex-grid { grid-template-columns:1fr; } .exhibition-page .ex-poster { justify-self:start; } }
     @media(max-width:640px) { .exhibition-page .ex-program > div { grid-template-columns:1fr; gap:.4rem; } .exhibition-page .ex-actions { align-items:flex-start; } .exhibition-page .event-details > div { grid-template-columns:85px minmax(0,1fr); gap:.7rem; } }
   </style>
+  <link rel="stylesheet" href="assets/css/analytics.css" />
+  <script defer src="assets/js/analytics.js"></script>
 </head>
 <body class="gallery-page events-page exhibition-page">
 <header class="site-header" id="top">
@@ -163,6 +165,7 @@
   </div>
 
   <div class="footer__bottom">
+    <div><a class="footer__link" href="privacy.html">Politika privatnosti</a> <button type="button" data-analytics-settings>Podesi kolačiće</button></div>
     <div class="muted">© Milica Novaković. Sva prava zadržana.</div>
     <a class="muted footer__top-link" href="#top">Nazad na vrh ↑</a>
   </div>

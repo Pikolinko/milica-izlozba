@@ -138,6 +138,8 @@
     }
   </style>
 
+  <link rel="stylesheet" href="assets/css/analytics.css" />
+  <script defer src="assets/js/analytics.js"></script>
 </head>
 <body class="gallery-page">
 
@@ -650,6 +652,7 @@
   </div>
 
   <div class="footer__bottom">
+    <div><a class="footer__link" href="privacy.html">Politika privatnosti</a> <button type="button" data-analytics-settings>Podesi kolačiće</button></div>
     <div class="muted">© Milica Novaković. Sva prava zadržana.</div>
     <a class="muted footer__top-link" href="#top">Nazad na vrh ↑</a>
   </div>
@@ -709,6 +712,7 @@
     lightboxImage.src = item.img.currentSrc || item.img.src;
     lightboxImage.alt = item.img.alt || ('Slika: ' + item.title);
     caption.textContent = item.year ? item.title + ' · ' + item.year : item.title;
+    window.milicaAnalytics?.event('view_artwork', {item_id: item.article.id, item_name: item.title, item_type: 'artwork'});
   }
 
   function open(index, source) {

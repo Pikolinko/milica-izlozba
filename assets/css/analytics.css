@@ -1,0 +1,11 @@
+.analytics-panel[hidden], [data-analytics-settings][hidden] {display:none!important}
+.analytics-panel {position:fixed; bottom:16px; left:16px; right:16px; max-width:520px; z-index:10000; padding:22px; background:#f4f1eb; color:#352e29; border:1px solid #b8a894; border-radius:12px; box-shadow:0 8px 35px #0003; font-family:Inter,sans-serif; max-height:85vh; overflow:auto}
+.analytics-panel h2 {font-family:'Playfair Display',serif; font-size:1.35rem; margin:0 0 10px}
+.analytics-panel p {font-size:.9rem; line-height:1.6; margin:0 0 14px}
+.analytics-panel a {color:inherit;text-decoration:underline}
+.analytics-actions {display:flex;gap:10px;flex-wrap:wrap}
+.analytics-actions button {flex:1; min-width:100px; padding:12px; border:1px solid #79654b; background:#fff; color:#352e29; border-radius:5px; font:inherit; cursor:pointer}
+.analytics-actions button:focus-visible,[data-analytics-settings]:focus-visible {outline:2px solid #79654b;outline-offset:3px}
+[data-analytics-settings] {background:none;border:0;color:inherit;font:inherit;text-decoration:underline;cursor:pointer;padding:4px}
+.privacy-content {max-width:800px;margin:0 auto;padding:48px 20px;line-height:1.75}
+.privacy-content h2 {margin-top:24px;font-size:1.3rem}
