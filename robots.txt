@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://milicanova-art.rs/sitemap.xml
