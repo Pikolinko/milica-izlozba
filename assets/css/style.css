@@ -1230,6 +1230,52 @@ body{ overflow-x: hidden; }
   font-weight: 500;
 }
 
+/* Status dostupnosti — diskretna tačka i tekst u istoj boji */
+.gallery-page .gallery-artwork__meta .artwork-status,
+.bags-page .bag-collection__status,
+.bags-page .bag-specs .bag-specs__status,
+.bags-page .bags-status__item[data-status]{
+  font-family: inherit;
+  font-weight: 500;
+  letter-spacing: .04em;
+  text-transform: uppercase;
+}
+
+.gallery-page .artwork-status::before,
+.bags-page .bag-collection__status::before,
+.bags-page .bag-specs__status::before,
+.bags-page .bags-status__item[data-status]::before{
+  content: "";
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  margin-right: 7px;
+  border-radius: 50%;
+  background: currentColor;
+  vertical-align: .06em;
+}
+
+.gallery-page .gallery-artwork[data-status="dostupno"] .artwork-status,
+.bags-page .bag-collection[data-status="dostupno"] .bag-collection__status,
+.bags-page .bag-collection[data-status="dostupno"] .bag-specs__status,
+.bags-page .bags-status__item[data-status="dostupno"]{
+  color: #52734D;
+}
+
+.gallery-page .gallery-artwork[data-status="prodato"] .artwork-status,
+.bags-page .bag-collection[data-status="prodato"] .bag-collection__status,
+.bags-page .bag-collection[data-status="prodato"] .bag-specs__status,
+.bags-page .bags-status__item[data-status="prodato"]{
+  color: #984F48;
+}
+
+.gallery-page .gallery-artwork[data-status="privatna kolekcija"] .artwork-status,
+.bags-page .bag-collection[data-status="privatna kolekcija"] .bag-collection__status,
+.bags-page .bag-collection[data-status="privatna kolekcija"] .bag-specs__status,
+.bags-page .bags-status__item[data-status="privatna kolekcija"]{
+  color: #8A7043;
+}
+
 .gallery-artwork__actions{
   margin-top: 2rem;
   display: flex;
@@ -1442,8 +1488,22 @@ body{ overflow-x: hidden; }
     width: 100%;
   }
 
+  .gallery-page .gallery-artwork__actions .gallery-btn{
+    min-width: 0;
+    text-align: center;
+    white-space: normal;
+    overflow-wrap: anywhere;
+  }
+
   .gallery-page .footer__nav{
     columns: 1;
+  }
+}
+
+/* Duži nazivi upita na uskim ekranima */
+@media (max-width: 380px){
+  .gallery-page .gallery-artwork__actions{
+    grid-template-columns: 1fr;
   }
 }
 
@@ -3267,4 +3327,11 @@ body.events-page{
     grid-template-columns: 1fr;
     gap: .35rem;
   }
+}
+
+/* ====== Art torbe — dodatni status kolekcije ====== */
+.bags-page .bag-collection[data-status="nova kolekcija"] .bag-collection__status,
+.bags-page .bag-collection[data-status="nova kolekcija"] .bag-specs__status,
+.bags-page .bags-status__item[data-status="nova kolekcija"]{
+  color: #586C7C;
 }
