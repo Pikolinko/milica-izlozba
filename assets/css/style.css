@@ -3351,3 +3351,7 @@ body.events-page{
 .bags-page .bags-status__item[data-status="nova kolekcija"]{
   color: #586C7C;
 }
+
+/* C6: gallery search */
+.gallery-page .gallery-artwork[hidden] { display: none; }
+.gallery-search-result { margin: .6rem 0 0; font-size: .875rem; }

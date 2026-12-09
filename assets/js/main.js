@@ -43,42 +43,6 @@
 
 
 // ---------------------------------------------------------
-// 2. GALLERY SEARCH
-// Radi samo na gallery.html
-// ---------------------------------------------------------
-
-(() => {
-  const search = document.getElementById("artSearch");
-  const items = document.querySelectorAll(".artwork");
-
-  if (!search || !items.length) return;
-
-  search.addEventListener("input", () => {
-    const query = search.value
-      .trim()
-      .toLowerCase();
-
-    items.forEach((item) => {
-      const title = (
-        item.dataset.title || ""
-      ).toLowerCase();
-
-      const year = (
-        item.dataset.year || ""
-      ).toLowerCase();
-
-      const matches =
-        !query ||
-        title.includes(query) ||
-        year.includes(query);
-
-      item.style.display = matches ? "" : "none";
-    });
-  });
-})();
-
-
-// ---------------------------------------------------------
 // 3. COPY DESCRIPTION BUTTONS
 // Radi na gallery.html
 // ---------------------------------------------------------
@@ -230,9 +194,7 @@
         }
 
         const target =
-          document.querySelector(
-            targetId
-          );
+          document.getElementById(targetId.slice(1));
 
         if (!target) return;
 
