@@ -3,22 +3,76 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Milica Novaković — Slikarstvo</title>
-  <meta name="description" content="Zvanični portfolio slikarke Milice Novaković — odabrani radovi, biografija, izložbe, događaji i art torbe." />
+  <title>Milica Novaković – Slikarstvo i originalne umetničke slike</title>
+  <meta name="description" content="Upoznajte umetnički svet Milice Novaković. Otkrijte originalne slike, autorske art torbe, biografiju umetnice i aktuelne izložbe." />
   <meta name="theme-color" content="#f4f1eb" />
 
   <link rel="icon" type="image/png" href="slike/icon.png" />
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:wght@500;600&display=swap" rel="stylesheet">
+
+
+
   <link rel="stylesheet" href="assets/css/style.css" />
   <script defer src="assets/js/main.js"></script>
 
-  <meta property="og:title" content="Milica Novaković — Slikarstvo" />
-  <meta property="og:description" content="Portfolio slikarke Milice Novaković — odabrani radovi, biografija, događaji i art torbe." />
-  <meta property="og:type" content="website" />
   <link rel="stylesheet" href="assets/css/analytics.css" />
   <script defer src="assets/js/analytics.js"></script>
+  <!-- SEO metadata and structured data -->
+  <link rel="canonical" href="https://milicanova-art.rs/" />
+  <meta property="og:title" content="Milica Novaković – Slikarstvo i originalne umetničke slike" />
+  <meta property="og:description" content="Upoznajte umetnički svet Milice Novaković. Otkrijte originalne slike, autorske art torbe, biografiju umetnice i aktuelne izložbe." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://milicanova-art.rs/" />
+  <meta property="og:site_name" content="Milica Novaković" />
+  <meta property="og:locale" content="sr_RS" />
+  <meta property="og:image" content="https://milicanova-art.rs/slike/hero.jpg" />
+  <meta property="og:image:alt" content="Umetnički rad Milice Novaković" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Milica Novaković – Slikarstvo i originalne umetničke slike" />
+  <meta name="twitter:description" content="Upoznajte umetnički svet Milice Novaković. Otkrijte originalne slike, autorske art torbe, biografiju umetnice i aktuelne izložbe." />
+  <meta name="twitter:image" content="https://milicanova-art.rs/slike/hero.jpg" />
+  <meta name="twitter:image:alt" content="Umetnički rad Milice Novaković" />
+  <script type="application/ld+json">
+  {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://milicanova-art.rs/#website",
+      "url": "https://milicanova-art.rs/",
+      "name": "Milica Novaković",
+      "inLanguage": "sr",
+      "publisher": {
+        "@id": "https://milicanova-art.rs/#milica-novakovic"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://milicanova-art.rs/#milica-novakovic",
+      "name": "Milica Novaković",
+      "url": "https://milicanova-art.rs/artist.html",
+      "image": "https://milicanova-art.rs/slike/milica.jpg",
+      "jobTitle": "Slikarka i ilustratorka",
+      "sameAs": [
+        "https://instagram.com/milicanova.art/"
+      ]
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://milicanova-art.rs/#webpage",
+      "url": "https://milicanova-art.rs/",
+      "name": "Milica Novaković – Slikarstvo i originalne umetničke slike",
+      "description": "Upoznajte umetnički svet Milice Novaković. Otkrijte originalne slike, autorske art torbe, biografiju umetnice i aktuelne izložbe.",
+      "isPartOf": {
+        "@id": "https://milicanova-art.rs/#website"
+      },
+      "inLanguage": "sr",
+      "mainEntity": {
+        "@id": "https://milicanova-art.rs/#milica-novakovic"
+      }
+    }
+  ]
+}
+  </script>
 </head>
 <body class="home-page">
 
@@ -27,7 +81,7 @@
 
   <nav class="nav" aria-label="Glavna navigacija">
     <a href="index.html" class="brand" aria-label="Milica Novaković — početna">
-      <img class="brand__logo" src="slike/logo.png" alt="" width="48" height="48" />
+      <img class="brand__logo" src="slike/ui/logo.webp" alt="" width="48" height="48" />
       <span class="brand__text">MILICA NOVAKOVIĆ</span>
     </a>
 
@@ -50,7 +104,7 @@
 
 <main id="content">
   <section class="portfolio-hero" aria-labelledby="hero-title">
-    <img class="portfolio-hero__image" src="slike/hero.jpg" alt="Umetnički rad Milice Novaković" fetchpriority="high" />
+    <img class="portfolio-hero__image" src="slike/desktop/hero.webp" srcset="slike/mobile/hero.webp 824w, slike/desktop/hero.webp 1648w" sizes="(max-width: 640px) max(100vw, 50vh), 100vw" alt="Umetnički rad Milice Novaković" fetchpriority="high" />
     <div class="portfolio-hero__veil" aria-hidden="true"></div>
 
     <div class="container portfolio-hero__content">
@@ -74,7 +128,7 @@
       <div class="featured-grid">
         <a class="featured-work" href="gallery.html#13">
           <div class="featured-work__media">
-            <img loading="lazy" src="slike/slika13.jpg" alt="Pogled sa Košara i Paštrika" />
+            <img loading="lazy" src="slike/desktop/slika13.webp" srcset="slike/mobile/slika13.webp 796w, slike/desktop/slika13.webp 1194w" sizes="(max-width: 640px) 92vw, (max-width: 980px) 46vw, 31vw" alt="Pogled sa Košara i Paštrika – Ulje na platnu, 90 × 90 cm, 2022/2024, Milica Novaković" />
           </div>
           <div class="featured-work__meta">
             <h3>Pogled sa Košara i Paštrika</h3>
@@ -84,7 +138,7 @@
 
         <a class="featured-work" href="gallery.html#1">
           <div class="featured-work__media">
-            <img loading="lazy" src="slike/slika1.jpg" alt="Ruka spasa I" />
+            <img loading="lazy" src="slike/desktop/slika1.webp" srcset="slike/mobile/slika1.webp 536w, slike/desktop/slika1.webp 803w" sizes="(max-width: 640px) 92vw, (max-width: 980px) 46vw, 31vw" alt="Ruka spasa I – Ulje na platnu, 60 × 90 cm, 2023/2024, Milica Novaković" />
           </div>
           <div class="featured-work__meta">
             <h3>Ruka spasa I</h3>
@@ -94,7 +148,7 @@
 
         <a class="featured-work" href="gallery.html#9">
           <div class="featured-work__media">
-            <img loading="lazy" src="slike/slika9.jpg" alt="Povratak majke" />
+            <img loading="lazy" src="slike/desktop/slika9.webp" srcset="slike/mobile/slika9.webp 549w, slike/desktop/slika9.webp 824w" sizes="(max-width: 640px) 92vw, (max-width: 980px) 46vw, 31vw" alt="Povratak majke – Ulje na platnu, 70 × 100 cm, 2025/2026, Milica Novaković" />
           </div>
           <div class="featured-work__meta">
             <h3>Povratak majke</h3>
@@ -112,7 +166,7 @@
   <section class="home-section about-preview" aria-labelledby="about-title">
     <div class="container about-preview__grid">
       <div class="about-preview__media">
-        <img loading="lazy" src="slike/milica-atelje.jpg" alt="Milica Novaković u ateljeu" />
+        <img loading="lazy" src="slike/desktop/milica-atelje.webp" srcset="slike/mobile/milica-atelje.webp 533w, slike/desktop/milica-atelje.webp 800w" sizes="(max-width: 640px) 92vw, (max-width: 980px) 92vw, 46vw" alt="Milica Novaković u ateljeu" />
       </div>
 
       <div class="about-preview__content">

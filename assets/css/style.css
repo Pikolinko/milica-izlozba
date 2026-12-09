@@ -1,3 +1,19 @@
+/* ====== Lokalni fontovi (C5) ====== */
+@font-face {
+  font-family: 'Inter';
+  src: url('../fonts/inter.woff2') format('woff2');
+  font-style: normal;
+  font-weight: 300 600;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Playfair Display';
+  src: url('../fonts/playfair-display.woff2') format('woff2');
+  font-style: normal;
+  font-weight: 500 600;
+  font-display: swap;
+}
+
 /* ====== Reset / base ====== */
 :root{
   --bg: #0d131b;
@@ -916,7 +932,7 @@ body{ overflow-x: hidden; }
 .gallery-page{
   background:
     linear-gradient(rgba(249,245,238,.74), rgba(249,245,238,.74)),
-    url("../../slike/pozadina-mramor.jpg") center top / cover fixed no-repeat;
+    url("../../slike/ui/pozadina-mramor.webp") center top / cover fixed no-repeat;
   color: #211b17;
 }
 
@@ -2305,7 +2321,7 @@ body.events-page{
       var(--site-bg-overlay),
       var(--site-bg-overlay)
     ),
-    url("../../slike/pozadina-mramor.jpg") center top / cover fixed no-repeat;
+    url("../../slike/ui/pozadina-mramor.webp") center top / cover fixed no-repeat;
 }
 
 /* Prevent page-specific old backgrounds from visually overriding the common theme */
