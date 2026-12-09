@@ -208,3 +208,38 @@
     );
   });
 })();
+
+// ---------------------------------------------------------
+// 6. CONTACT FORM
+// ---------------------------------------------------------
+
+(() => {
+  const form = document.querySelector(".contact-form");
+
+  if (!form) return;
+
+  form.addEventListener("submit", (event) => {
+    event.preventDefault();
+
+    const name = document.getElementById("contact-name").value.trim();
+    const email = document.getElementById("contact-email").value.trim();
+    const subject = document.getElementById("contact-subject").value;
+    const message = document.getElementById("contact-message").value.trim();
+
+    const body = [
+      `Ime: ${name}`,
+      `Email: ${email}`,
+      `Tema: ${subject}`,
+      "",
+      "Poruka:",
+      message
+    ].join("\r\n");
+
+    const mailto =
+      "mailto:milicanova.art@gmail.com" +
+      "?subject=" + encodeURIComponent(subject) +
+      "&body=" + encodeURIComponent(body);
+
+    window.location.href = mailto;
+  });
+})();
